@@ -3,6 +3,18 @@ import { CanopyTop, RootFloor, VineBorder, LeafCluster } from '../components/Tro
 
 const portfolioItems = [
   {
+    title: "Cognitive Sovereignty",
+    medium: "Mentor project · AI Safety for Builders · 2026",
+    desc: "A tool that warns people when their use of AI shifts from support to dependency, interdisciplinary project by fellows.",
+    link: "https://aisafety.builders/mentors/jeanne-v",
+  },
+  {
+    title: "Right to Opt Out",
+    medium: "Working group contribution · ITU U4SSC · 2026",
+    desc: "Digital Public Infrastructure in cities and keeping human alternatives as a safeguard against gradual disempowerment.",
+    file: "/U4SSC-DPI-WG1-Vincendeau.pdf",
+  },
+  {
     title: "Cosmos Proposal 2026",
     medium: "Application · Philosopher Builder Grant · 2026",
     desc: "Multilingual application to monitor and counter personal AI use, dependency and assessing levels of cognitive offloading.",

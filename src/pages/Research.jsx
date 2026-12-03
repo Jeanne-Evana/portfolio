@@ -3,6 +3,14 @@ import SectionHeading from '../components/SectionHeading'
 const publications = [
   {
     year: '2026',
+    title: 'AI Governance Design Index: Power Concentration, Reversibility and Efficiency',
+    venue: 'Internet Governance Forum',
+    type: 'Conceptual Work',
+    href: 'https://governance-index.camilla-balbis.workers.dev/',
+    note: 'IGF lightning talk #40; GigaNet symposium paper',
+  },
+  {
+    year: '2026',
     title: 'Sino-US AI Geopolitical Game Theory',
     venue: 'The Loop by ECPR',
     type: 'Policy',
